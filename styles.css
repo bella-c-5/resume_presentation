@@ -1,0 +1,156 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #111;
+  background: #fff;
+}
+
+.header {
+  padding: 24px 24px 0 24px;
+}
+
+.name {
+  text-align: center;
+  font-size: 64px;
+  font-weight: 800;
+  margin: 0 0 14px 0;
+  letter-spacing: 0.5px;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  padding-bottom: 14px;
+}
+
+.tab {
+  display: inline-block;
+  padding: 12px 28px;
+  border: 2px solid #111;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #111;
+  font-size: 20px;
+  background: #fff;
+}
+
+.tab.active {
+  background: #d0d0d0;
+}
+
+.divider {
+    height: 2px;
+    background: #111;
+    opacity: 0.35;
+    margin-top: 6px;
+    width: calc(100% + 48px);
+    margin-left: -24px;
+  }
+
+.wrap {
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 28px;
+  align-items: start;
+  padding: 26px 24px 40px 24px;
+}
+
+.full-width {
+    grid-template-columns: 1fr;
+}
+  
+.full-width .content {
+    max-width: none;
+}
+
+.content {
+  max-width: 920px;
+}
+
+.block {
+  margin-bottom: 24px;
+}
+
+.section-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 6px 0;
+}
+
+.text {
+  font-size: 20px;
+  line-height: 1.35;
+  margin: 0;
+}
+
+.spacer {
+  display: inline-block;
+  width: 28px;
+}
+
+.job {
+  margin-top: 14px;
+}
+
+.job-title {
+  font-size: 20px;
+  font-weight: 400;
+  margin: 0;
+}
+
+.job-dates {
+  font-size: 20px;
+  margin: 2px 0 8px 0;
+}
+
+.bullets {
+  margin: 0 0 0 22px;
+  padding: 0;
+  font-size: 20px;
+  line-height: 1.35;
+}
+
+.bullets li {
+  margin: 8px 0;
+}
+
+.side {
+  display: flex;
+  justify-content: center;
+}
+
+.photo-card {
+  position: relative;
+  width: 380px;
+  height: 320px;
+  background: #d9d9d9;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  opacity: 0.9;
+}
+
+.photo-overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 56px;
+  font-weight: 500;
+  color: #111;
+}
+
+@media (max-width: 980px) {
+  .name { font-size: 48px; }
+  .wrap { grid-template-columns: 1fr; }
+  .side { justify-content: flex-start; }
+  .photo-card { width: 100%; max-width: 420px; }
+}
